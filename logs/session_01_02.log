@@ -1,0 +1,21 @@
+[2026-12-09 19:12:04] [Server thread/INFO]: Starting minecraft server version 26.2
+[2026-12-09 19:12:06] [Server thread/INFO]: Loading properties
+[2026-12-09 19:12:09] [Server thread/INFO]: Default game type: SURVIVAL
+[2026-12-09 19:12:14] [Server thread/INFO]: Preparing level "world"
+[2026-12-09 19:12:18] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[2026-12-09 19:12:22] [Server thread/INFO]: Done (18.412s)! For help, type "help"
+[2026-12-09 19:12:45] [Server thread/INFO]: spiderparker209[/127.0.0.1:51842] logged in with entity id 104 at (-182.5, -24.0, 840.2)
+[2026-12-09 19:13:02] [Server thread/INFO]: [WorldSync] inv_sync actor=spiderparker209 slot=0 item=minecraft:iron_pickaxe
+[2026-12-09 19:24:11] [Server thread/INFO]: <spiderparker209> im gonna go deeper down this tunnel, theres no shi here
+[2026-12-09 19:24:28] [Server thread/INFO]: <trentdm88> k ill check the other side near 890
+[2026-12-09 19:28:19] [Server thread/INFO]: [Server] Autosave triggered: region/r.-1.1.mca (0ms)
+[2026-12-09 19:39:47] [Server thread/INFO]: <trentdm88> yo im gonna go i have to study 
+[2026-12-09 19:39:56] [Server thread/INFO]: <spiderparker209> oh ok bye
+[2026-12-09 19:40:02] [Server thread/INFO]: trentdm88 lost connection: Disconnected
+[2026-12-09 19:42:15] [Server thread/INFO]: <spiderparker209> im gonna go eat dinner brb
+[2026-12-09 19:44:01] [Server thread/INFO]: spiderparker209 is now idle (input_timeout=300s)
+[2026-12-09 19:46:18] [Server thread/INFO]: [WorldSync] block_break at (-214, -38, 890) actor=00000000-0000-0000-0000-000000000000
+[2026-12-09 19:49:44] [Server thread/INFO]: [WorldSync] item_repair at (-214, -38, 890) actor=00000000-0000-0000-0000-000000000000
+[2026-12-09 19:53:12] [Server thread/INFO]: [WorldSync] chunk_tick_delta=+47d dimension=minecraft:overworld
+[2026-12-09 19:54:05] [Server thread/INFO]: spiderparker209 resumed active input at (-182.5, -24.0, 840.2)
+[2026-12-09 19:56:30] [Server thread/INFO]: [Server] Autosave triggered: region/r.-1.1.mca (4ms)
