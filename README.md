@@ -11,3 +11,7 @@ local wrapper script to run a private survival server, grab periodic world backu
 ## Notes
 
 Logs are raw server output. If a session ends weird or times out while I'm away, the timestamps in `logs/` might look slightly off.
+
+---
+
+> Co-authored with @trentdm88
